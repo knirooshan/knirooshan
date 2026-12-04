@@ -57,9 +57,9 @@
 ### GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=knirooshan&show_icons=true&hide_border=true&count_private=true&title_color=17E0A2&icon_color=17E0A2&text_color=c9d1d9&bg_color=0d1117" height="170" alt="Kaveesha's GitHub Stats"/>
+  <img src="https://raw.githubusercontent.com/knirooshan/knirooshan/output/stats.svg" height="170" alt="Kaveesha's GitHub Stats"/>
   &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=knirooshan&layout=compact&hide_border=true&langs_count=8&title_color=17E0A2&text_color=c9d1d9&bg_color=0d1117" height="170" alt="Top Languages"/>
+  <img src="https://raw.githubusercontent.com/knirooshan/knirooshan/output/top-langs.svg" height="170" alt="Top Languages"/>
 </div>
 
 <div align="center">
@@ -71,7 +71,7 @@
 ### Contribution Activity
 
 <p align="center">
-  <img src="https://github-activity-graph.luckylinux.dev/graph?username=knirooshan&hide_border=true&area=true&bg_color=0d1117&color=17E0A2&line=17E0A2&point=ffffff" alt="Contribution Graph"/>
+  <img src="https://raw.githubusercontent.com/knirooshan/knirooshan/output/activity-graph.svg" alt="Contribution Graph"/>
 </p>
 
 ---
